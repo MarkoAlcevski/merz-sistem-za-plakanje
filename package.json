@@ -1,0 +1,15 @@
+{
+  "name": "merdz-sky-apartments-booking",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.7.9"
+  },
+  "scripts": {
+    "build": "echo \"Static site with Netlify Functions\""
+  }
+}
